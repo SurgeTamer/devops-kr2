@@ -1,3 +1,5 @@
+# KR2: Stefanov
+
 import os
 import socket
 
